@@ -1,0 +1,17 @@
+.idea/
+.vscode/
+*.swp
+.DS_Store
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+/docs/
+AGENT*.md
+.agentsmd

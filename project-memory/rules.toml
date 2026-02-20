@@ -1,0 +1,7 @@
+[[rule]]
+id = "no_todo_in_src"
+description = "Avoid TODO/FIXME in production code"
+severity = "review"
+type = "regex"
+pattern = '(?m)^\s*(#|//|/\*|\*)\s*(TODO|FIXME)'
+include = ["src/**", "app/**"]

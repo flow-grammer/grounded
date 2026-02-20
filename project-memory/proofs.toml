@@ -1,0 +1,4 @@
+[[proof]]
+name = "unit_tests"
+command = "python3 -m unittest discover -s tests -v"
+required = false
