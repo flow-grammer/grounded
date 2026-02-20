@@ -66,7 +66,7 @@ def scaffold_memory(repo_root: Path) -> list[Path]:
         "proofs.toml": (
             "[[proof]]\n"
             "name = \"unit_tests\"\n"
-            "command = \"python3 -m unittest discover -s tests -v\"\n"
+            "command = \"PYTHONPATH=src python3 -m unittest discover -s tests -v\"\n"
             "required = false\n"
         ),
     }

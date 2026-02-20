@@ -22,6 +22,8 @@ class MemoryTests(unittest.TestCase):
             self.assertTrue(config.decisions_present)
             self.assertEqual(len(config.rules), 1)
             self.assertEqual(config.rules[0].id, "no_todo_in_src")
+            self.assertEqual(len(config.proofs), 1)
+            self.assertIn("PYTHONPATH=src", config.proofs[0].command)
 
 
 if __name__ == "__main__":

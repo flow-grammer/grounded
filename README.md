@@ -12,6 +12,12 @@ Then it returns one simple verdict:
 - `REVIEW`
 - `BLOCK`
 
+## Demo
+
+![Grounded demo](assets/grounded-demo.gif)
+
+The demo shows one pass through `grounded init`, `grounded install`, and `grounded check`.
+
 ## Why
 
 AI coding tools move fast, but teams still struggle with:
@@ -132,7 +138,7 @@ include = ["src/**", "app/**"]
 ```toml
 [[proof]]
 name = "unit_tests"
-command = "python3 -m unittest discover -s tests -v"
+command = "PYTHONPATH=src python3 -m unittest discover -s tests -v"
 required = false
 ```
 
@@ -150,3 +156,8 @@ Grounded appends generated regex rules into `project-memory/rules.toml`.
 
 - Use normal bullets for `review` severity.
 - Prefix with `[block]` to create a `block` severity rule.
+
+## Release
+
+- Current release: `v0.1.0`
+- Releases: `https://github.com/flow-grammer/grounded/releases`
